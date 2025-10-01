@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a0072d68295ae164797d97ab71bbead7, type: 3}
+  m_Name: ListEnemy_Level8
+  m_EditorClassIdentifier: 
+  enemyListLevelSO:
+  - {fileID: 11400000, guid: 6c5440928300ae34fa49e31907a56807, type: 2}
+  - {fileID: 11400000, guid: c981d5052b202204d9a69d735f0d0944, type: 2}
+  - {fileID: 11400000, guid: 38a4f9cbaea68c344a9184b738f0e56f, type: 2}

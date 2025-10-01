@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &6076566579638519483
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1274931442849594293, guid: d3fec2a5fdd25964fa63d1375f4b7d92, type: 3}
+      propertyPath: behaviour
+      value: 
+      objectReference: {fileID: 5511622711266184900}
+    - target: {fileID: 3730961360187233099, guid: d3fec2a5fdd25964fa63d1375f4b7d92, type: 3}
+      propertyPath: m_Color.b
+      value: 0.73482585
+      objectReference: {fileID: 0}
+    - target: {fileID: 3730961360187233099, guid: d3fec2a5fdd25964fa63d1375f4b7d92, type: 3}
+      propertyPath: m_Color.g
+      value: 0.4324048
+      objectReference: {fileID: 0}
+    - target: {fileID: 3730961360187233099, guid: d3fec2a5fdd25964fa63d1375f4b7d92, type: 3}
+      propertyPath: m_Color.r
+      value: 0.745283
+      objectReference: {fileID: 0}
+    - target: {fileID: 7445387004237372681, guid: d3fec2a5fdd25964fa63d1375f4b7d92, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7445387004237372681, guid: d3fec2a5fdd25964fa63d1375f4b7d92, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7445387004237372681, guid: d3fec2a5fdd25964fa63d1375f4b7d92, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7445387004237372681, guid: d3fec2a5fdd25964fa63d1375f4b7d92, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7445387004237372681, guid: d3fec2a5fdd25964fa63d1375f4b7d92, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7445387004237372681, guid: d3fec2a5fdd25964fa63d1375f4b7d92, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7445387004237372681, guid: d3fec2a5fdd25964fa63d1375f4b7d92, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7445387004237372681, guid: d3fec2a5fdd25964fa63d1375f4b7d92, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7445387004237372681, guid: d3fec2a5fdd25964fa63d1375f4b7d92, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7445387004237372681, guid: d3fec2a5fdd25964fa63d1375f4b7d92, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8676306014960058137, guid: d3fec2a5fdd25964fa63d1375f4b7d92, type: 3}
+      propertyPath: m_Name
+      value: PinkChicken
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 6310470833274188310, guid: d3fec2a5fdd25964fa63d1375f4b7d92, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8676306014960058137, guid: d3fec2a5fdd25964fa63d1375f4b7d92, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5511622711266184900}
+  m_SourcePrefab: {fileID: 100100000, guid: d3fec2a5fdd25964fa63d1375f4b7d92, type: 3}
+--- !u!1 &3187461402396342690 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8676306014960058137, guid: d3fec2a5fdd25964fa63d1375f4b7d92, type: 3}
+  m_PrefabInstance: {fileID: 6076566579638519483}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &5511622711266184900
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3187461402396342690}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e81fb56e11654b943b5fc2b767ee433a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  enemyObjectSO: {fileID: 11400000, guid: c981d5052b202204d9a69d735f0d0944, type: 2}
+  ratioChickenLeg: 0.2
+  ratioItem: 0.2
+  ratioLayEggs: 0.5
+  timeLayEggsFixed: 3
+  heart:
+  - {x: 0.018847942, y: 0.05400896, z: 0}
+  - {x: -1.231152, y: 1.3040085, z: 0}
+  - {x: -2.481152, y: 2.5540085, z: 0}
+  - {x: -1.231152, y: 3.8040085, z: 0}
+  - {x: 0.018847942, y: 2.5540085, z: 0}
+  - {x: 1.268848, y: 3.8040085, z: 0}
+  - {x: 2.518848, y: 2.5540085, z: 0}
+  - {x: 1.268848, y: 1.3040085, z: 0}
